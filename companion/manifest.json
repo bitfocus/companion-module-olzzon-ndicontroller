@@ -1,0 +1,27 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "olzzon-ndicontroller",
+	"name": "olzzon-ndicontroller",
+	"shortname": "ndi-controller",
+	"description": "Switches sources in Olzzon NDI Controller",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-olzzon-ndicontroller.git",
+	"bugs": "https://github.com/bitfocus/companion-module-olzzon-ndicontroller/issues",
+	"maintainers": [
+		{
+			"name": "Kasper Olsson Hans"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Olzzon",
+	"products": ["NDI Controller"],
+	"keywords": ["NDI", "Matrix"]
+}
